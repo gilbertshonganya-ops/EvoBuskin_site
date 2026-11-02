@@ -7,8 +7,7 @@
 
   /* Liens vers l'application : <a data-app> ; si APP_URL est vide, on renvoie vers la page « Installer ». */
   $$("a[data-app]").forEach(function (a) {
-    var path = a.getAttribute("data-app") || "";
-    if (CFG.APP_URL) { a.href = CFG.APP_URL + (path && path !== "open" ? "/" + path : ""); a.target = "_blank"; a.rel = "noopener"; }
+    if (CFG.PLAY_STORE_URL) { a.href = CFG.PLAY_STORE_URL; a.target = "_blank"; a.rel = "noopener"; }
     else { a.href = "telecharger.html#acces"; }
   });
 
@@ -18,7 +17,7 @@
   $$("[data-contact='email']").forEach(function (el) { if (mail) { el.href = "mailto:" + mail; el.textContent = mail; el.hidden = false; } });
   $$("[data-contact-empty]").forEach(function (el) { el.hidden = !!(wa || mail); });
 
-  $$("[data-app-missing]").forEach(function (el) { el.hidden = !!CFG.APP_URL; });
+  $$("[data-app-missing]").forEach(function (el) { el.hidden = !!CFG.PLAY_STORE_URL; });
 
   /* Menu mobile */
   var burger = $(".burger"), nav = $(".nav");
@@ -63,7 +62,7 @@
     var base = "assets/img/screens/";
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
     gal.innerHTML = window.EVO_SCREENS.map(function (s, i) {
-      var hand = i % 3 === 1 ? '<img class="hand' + (i % 2 ? ' mir' : '') + '" src="assets/img/hands/prise-peau' + (1 + (i % 4)) + '.svg" alt="" aria-hidden="true">' : '';
+      var hand = '';
       return '<figure class="shot" data-cat="' + esc(s.cat) + '"><button type="button" data-src="' + base + esc(s.file) + '" data-cap="' + esc(s.titre) + '" aria-label="Agrandir : ' + esc(s.titre) + '">' +
         '<div class="phone" style="--w:230px"><div class="scr"><img src="' + base + esc(s.file) + '" alt="Écran EvoBusKin : ' + esc(s.titre) + '" loading="lazy" width="585" height="1200"></div>' + hand + '</div></button>' +
         '<figcaption><strong>' + esc(s.titre) + (s.plan ? ' <span class="tag ' + (s.plan === "Pro" ? "pro" : "prem") + '">' + esc(s.plan) + '</span>' : '') + '</strong><span>' + esc(s.texte) + '</span></figcaption></figure>';
