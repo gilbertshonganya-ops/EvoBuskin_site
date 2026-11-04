@@ -374,3 +374,8 @@ dialog.lightbox::backdrop { background: rgba(6,13,31,.82); }
 @media (max-width: 900px) { .vendor { grid-template-columns: 1fr; } }
 .steps-visual { overflow: visible; padding: 24px 0; }
 .steps-visual .step-fig .phone { margin-bottom: 0; }
+
+.feat-icons { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.feat-ico { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 8px 16px 8px 8px; box-shadow: var(--shadow-sm); }
+.feat-ico b { width: 44px; height: 44px; border-radius: 12px; background: var(--green-soft); display: grid; place-items: center; font-size: 1.6rem; font-weight: 400; }
+.feat-ico i { font-style: normal; font-weight: 800; color: var(--navy); }

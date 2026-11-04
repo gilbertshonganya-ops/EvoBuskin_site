@@ -11,4 +11,4 @@ Site statique (HTML/CSS/JS), sans installation. Ouvrez `index.html` ou envoyez l
 index · fonctionnalites · ecrans · pourquoi · tarifs · telecharger · contact · conditions · confidentialite
 
 ## Sources des contenus
-Fonctionnalités et limites : README, V19/V20 et rapport de corrections de l'archive. Prix : version V20 (Gratuit 0 $, Pro 5 $, Premium 15 $ par mois ; 2 500 FC pour 1 $ ; essai Premium 7 jours).
+Fonctionnalités et limites : README, V19/V20 et rapport de corrections de l'archive. Prix : version V20 (Gratuit 0 $, Pro 5 $, Premium 15 $ par mois ;  ; essai Premium 7 jours).

@@ -8,7 +8,7 @@ window.EVO_SITE = {
   PLAY_STORE_URL: "https://aivacaisse.vercel.app",
 
   // Contact affiché sur le site
-  SUPPORT_WHATSAPP: "https://ma.me/243816945259",
+  SUPPORT_WHATSAPP: "243816945259",
   SUPPORT_EMAIL: "evobuskin@gmail.com",
 
   // Taux utilisé pour afficher les prix en francs congolais
