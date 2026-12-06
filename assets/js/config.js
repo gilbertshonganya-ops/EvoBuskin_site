@@ -5,7 +5,7 @@ window.EVO_SITE = {
   // >>> COLLEZ ICI LE LIEN DE L'APPLICATION SUR GOOGLE PLAY <<<
   // Exemple : "https://play.google.com/store/apps/details?id=com.evobuskin.app"
   // Tous les boutons « Télécharger » du site utilisent ce lien.
-  PLAY_STORE_URL: "https://.app.evobuskin.com",
+  PLAY_STORE_URL: "https://app.evobuskin.com",
 
   // Contact affiché sur le site
   SUPPORT_WHATSAPP: "243895006995",
